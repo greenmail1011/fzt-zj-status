@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FZT 自動出作業 · 狀態</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#fff; --ink:#1c2430; --mute:#667085; --line:#e4e7ec;
+    --accent:#2f5bea; --ok:#12805c; --okbg:#e3f5ee; --warn:#a15c00; --warnbg:#fff1d6;
+    --bad:#b42318; --badbg:#fde8e6; --info:#175cd3; --infobg:#e4eefe; --bar:#cfd8f6;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{--bg:#10141b; --card:#171d27; --ink:#e8ecf3; --mute:#98a2b3; --line:#283040;
+      --accent:#7b9bff; --ok:#5fd0a3; --okbg:#12332a; --warn:#f3b955; --warnbg:#3a2d10;
+      --bad:#ff8f84; --badbg:#3c1a17; --info:#8db4ff; --infobg:#17274a; --bar:#27375f;}
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font:15px/1.55 -apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif}
+  main{max-width:1040px;margin:0 auto;padding:28px 18px 60px}
+  header{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline;justify-content:space-between;margin-bottom:22px}
+  h1{font-size:22px;margin:0}
+  .meta{color:var(--mute);font-size:13px}
+  h2{font-size:16px;margin:30px 0 12px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  .card h3{margin:0 0 2px;font-size:16px}
+  .sub{color:var(--mute);font-size:13px;margin-bottom:12px}
+  .badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:600;white-space:nowrap}
+  .b-posted{background:var(--okbg);color:var(--ok)}
+  .b-draft{background:var(--infobg);color:var(--info)}
+  .b-waiting_login{background:var(--warnbg);color:var(--warn)}
+  .b-failed{background:var(--badbg);color:var(--bad)}
+  .b-idle{background:var(--line);color:var(--mute)}
+  .prob{display:flex;gap:10px;align-items:baseline;margin:6px 0}
+  .pid{font:600 13px ui-monospace,Menlo,Consolas,monospace;background:var(--bg);border:1px solid var(--line);
+    border-radius:6px;padding:1px 7px}
+  .note{color:var(--mute);font-size:13px;margin-top:10px}
+  a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--mute);font-weight:500;font-size:12px}
+  .bar{height:8px;background:var(--bar);border-radius:99px;overflow:hidden;min-width:90px}
+  .bar>i{display:block;height:100%;background:var(--accent)}
+  .yes{color:var(--ok);font-weight:600} .no{color:var(--mute)}
+  .scroll{overflow-x:auto}
+  .empty{color:var(--mute);padding:14px 0}
+  footer{margin-top:36px;color:var(--mute);font-size:12px}
+  #err{display:none;background:var(--badbg);color:var(--bad);border-radius:10px;padding:12px 14px;margin-bottom:16px}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>FZT 自動出作業</h1>
+    <div class="meta" id="meta">讀取中…</div>
+  </header>
+  <div id="err"></div>
+
+  <h2>各班本週狀態</h2>
+  <div class="grid" id="classes"></div>
+
+  <h2>學生進度（TOI 新手組）</h2>
+  <div id="progress"></div>
+
+  <h2>作業歷史</h2>
+  <div class="card scroll"><table id="history"></table></div>
+
+  <h2>排程執行紀錄</h2>
+  <div class="card scroll"><table id="runs"></table></div>
+
+  <footer>資料來源：<code>data/*.json</code>。每次排程或手動出題後由 <code>scripts/record.py</code> 更新並推送。學生姓名只應放在私人 repo。</footer>
+</main>
+
+<script>
+const STATE = {posted:'已發布', draft:'草稿待確認', waiting_login:'等待登入', failed:'失敗', idle:'尚無紀錄'};
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const get = n => fetch('data/' + n + '?t=' + Date.now()).then(r => { if(!r.ok) throw new Error(n + ' ' + r.status); return r.json(); });
+const fmt = s => { if(!s) return '—'; const d = new Date(s); return isNaN(d) ? esc(s) :
+  d.toLocaleString('zh-TW',{timeZone:'Asia/Taipei',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:false}); };
+const pUrl = p => (p.judge === 'fzt-judge' ? 'https://fzt-judge.com' : 'https://zerojudge.tw') + '/ShowProblem?problemid=' + p.id;
+
+Promise.all([get('classes.json'), get('assignments.json'), get('progress.json'), get('status.json'), get('toi_problems.json')])
+.then(([cl, as, pg, st, tp]) => {
+  const classes = cl.classes, total = tp.problems.length;
+  // 依發布日期排序（同日保留寫入順序），最後一筆才是該班最新作業
+  const hist = as.assignments.map((h,i)=>({...h,_i:i})).sort((a,b)=> String(a.posted_on).localeCompare(String(b.posted_on)) || a._i-b._i);
+  $('#meta').textContent = '最近排程：' + (st.last_run ? fmt(st.last_run) : '尚未執行') + '　資料更新：' + fmt(st.updated);
+
+  // 各班卡片：取該班最新一筆作業
+  $('#classes').innerHTML = classes.map(c => {
+    const mine = hist.filter(h => h.class === c.id);
+    const last = mine[mine.length - 1];
+    const state = (st.classes[c.id] || {}).state || (last ? last.status : 'idle');
+    const probs = last ? last.problems.map(p =>
+      `<div class="prob"><span class="pid">${esc(p.id)}</span><a href="${pUrl(p)}" target="_blank" rel="noopener">${esc(p.title)}</a></div>`).join('') :
+      '<div class="empty">還沒有作業</div>';
+    return `<div class="card">
+      <div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start">
+        <div><h3>${esc(c.name)}</h3><div class="sub">週${esc(c.weekday)}班 · ${esc(c.level_label)} · ${c.students.length} 人</div></div>
+        <span class="badge b-${esc(state)}">${STATE[state] || esc(state)}</span>
+      </div>
+      ${last ? `<div class="sub" style="margin-bottom:4px">${esc(last.title)}</div>` : ''}
+      ${probs}
+      ${last && last.note ? `<div class="note">${esc(last.note)}</div>` : ''}
+      <div class="note"><a href="${esc(c.classroom_url)}" target="_blank" rel="noopener">開啟 Classroom ↗</a></div>
+    </div>`;
+  }).join('');
+
+  // 學生進度：AC 數 + 最新作業是否已通過
+  $('#progress').innerHTML = classes.map(c => {
+    const mine = hist.filter(h => h.class === c.id);
+    const last = mine[mine.length - 1];
+    const lastIds = last ? last.problems.filter(p => p.judge !== 'fzt-judge').map(p => p.id) : [];
+    const head = '<th>學生</th><th>TOI 通過</th><th></th>' + lastIds.map(id => `<th>${esc(id)}</th>`).join('');
+    const rows = c.students.map(s => {
+      const ac = new Set(pg.students[String(s.zj_id)] || []);
+      const n = ac.size;
+      return `<tr><td>${esc(s.name)}</td><td>${n} / ${total}</td>
+        <td style="width:34%"><div class="bar"><i style="width:${(100*n/total).toFixed(1)}%"></i></div></td>
+        ${lastIds.map(id => `<td class="${ac.has(id) ? 'yes' : 'no'}">${ac.has(id) ? '已通過' : '尚未'}</td>`).join('')}</tr>`;
+    }).join('');
+    return `<div class="card scroll" style="margin-bottom:14px"><h3 style="margin:0 0 8px">${esc(c.name)}</h3>
+      <table><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table>
+      <div class="note">進度資料更新：${fmt(pg.updated)}。只計通過（AC），嘗試未通過不計。</div></div>`;
+  }).join('');
+
+  // 歷史
+  const cname = id => (classes.find(c => c.id === id) || {name:id}).name.split('｜')[0];
+  $('#history').innerHTML = '<thead><tr><th>日期</th><th>班級</th><th>標題</th><th>題目</th><th>狀態</th></tr></thead><tbody>' +
+    hist.slice().reverse().map(h => `<tr><td>${esc(h.posted_on)}</td><td>${esc(cname(h.class))}</td><td>${esc(h.title)}</td>
+      <td>${h.problems.map(p => `<a href="${pUrl(p)}" target="_blank" rel="noopener">${esc(p.id)} ${esc(p.title)}</a>`).join('<br>')}</td>
+      <td><span class="badge b-${esc(h.status)}">${STATE[h.status] || esc(h.status)}</span></td></tr>`).join('') + '</tbody>';
+
+  // 執行紀錄
+  $('#runs').innerHTML = st.runs && st.runs.length ?
+    '<thead><tr><th>時間</th><th>結果</th><th>摘要</th></tr></thead><tbody>' +
+    st.runs.map(r => `<tr><td>${fmt(r.at)}</td><td><span class="badge ${r.ok ? 'b-posted' : 'b-failed'}">${r.ok ? '成功' : '失敗'}</span></td><td>${esc(r.summary)}</td></tr>`).join('') + '</tbody>' :
+    '<tbody><tr><td class="empty">排程還沒有執行過。第一次執行後會出現在這裡。</td></tr></tbody>';
+}).catch(e => { const b = $('#err'); b.style.display = 'block';
+  b.textContent = '讀取資料失敗：' + e.message + '。若是直接開檔案，請改用 GitHub Pages 或在資料夾執行 python3 -m http.server。'; });
+</script>
+</body>
+</html>

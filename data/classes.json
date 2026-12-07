@@ -1,0 +1,95 @@
+{
+ "updated": "2026-12-07",
+ "classes": [
+  {
+   "id": "N",
+   "name": "N班｜Python語法班",
+   "weekday": "六",
+   "level_label": "初中級",
+   "classroom_id": "NjgxMzAxNjAwMzYz",
+   "classroom_url": "https://classroom.google.com/w/NjgxMzAxNjAwMzYz/t/all",
+   "students": [
+    {
+     "name": "小妤",
+     "zj_id": "N1"
+    },
+    {
+     "name": "小霆",
+     "zj_id": "N2"
+    },
+    {
+     "name": "小均",
+     "zj_id": "N3"
+    }
+   ],
+   "class_start": "15:30",
+   "class_end": "17:30",
+   "release_time": "17:20"
+  },
+  {
+   "id": "JK",
+   "name": "JK班｜APCS語法班",
+   "weekday": "日",
+   "level_label": "初、中級",
+   "classroom_id": "NzAyNDgxNjg1ODQ0",
+   "classroom_url": "https://classroom.google.com/w/NzAyNDgxNjg1ODQ0/t/all",
+   "students": [
+    {
+     "name": "小叡",
+     "zj_id": "JK1"
+    },
+    {
+     "name": "小翔",
+     "zj_id": "JK2"
+    },
+    {
+     "name": "小凡",
+     "zj_id": "JK3"
+    },
+    {
+     "name": "小嘉",
+     "zj_id": "JK4"
+    },
+    {
+     "name": "小竹",
+     "zj_id": "JK5"
+    }
+   ],
+   "class_start": "10:00",
+   "class_end": "12:00",
+   "release_time": "11:50"
+  },
+  {
+   "id": "AA",
+   "name": "AA班｜Python語法班",
+   "weekday": "日",
+   "level_label": "初級",
+   "classroom_id": "NzgyNTAyOTc3OTIy",
+   "classroom_url": "https://classroom.google.com/w/NzgyNTAyOTc3OTIy/t/all",
+   "class_start": "13:30",
+   "class_end": "15:30",
+   "release_time": "15:20",
+   "students": [],
+   "mode": "fixed",
+   "body": "作業從還沒做到的部分，繼續往下做。",
+   "link": "https://fzt-judge.com/Problems?tabid=DAILY#tab07",
+   "link_title": "未來斑馬線上解題系統"
+  },
+  {
+   "id": "AD",
+   "name": "AD班｜APCS語法班",
+   "weekday": "六",
+   "level_label": "",
+   "classroom_id": "NjkxNTk4MjM5NzA5",
+   "classroom_url": "https://classroom.google.com/w/NjkxNTk4MjM5NzA5/t/all",
+   "class_start": "13:30",
+   "class_end": "15:30",
+   "release_time": "15:20",
+   "students": [],
+   "mode": "fixed",
+   "body": "作業從還沒做到的部分，繼續往下做。",
+   "link": "https://fzt-judge.com/Problems?tabid=DAILY#tab07",
+   "link_title": "未來斑馬線上解題系統"
+  }
+ ]
+}

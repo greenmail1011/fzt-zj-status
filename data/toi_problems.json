@@ -1,0 +1,1125 @@
+{
+ "updated": "2026-12-07",
+ "problems": [
+  {
+   "id": "e621",
+   "title": "免費停車",
+   "source": "2019-10 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "e622",
+   "title": "虛擬寵物大師",
+   "source": "2019-10 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "e623",
+   "title": "PPAP",
+   "source": "2019-10 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "e806",
+   "title": "多項式計算",
+   "source": "2019-11 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "e807",
+   "title": "降雨量統計",
+   "source": "2019-11 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "e808",
+   "title": "不再傻傻等公車",
+   "source": "2019-11 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "e948",
+   "title": "基礎代謝率",
+   "source": "201903 TOI",
+   "style": "likely_math",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "e968",
+   "title": "班級名單",
+   "source": "201903 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "e969",
+   "title": "大吃大喝",
+   "source": "201903 TOI",
+   "style": "likely_math",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "e970",
+   "title": "粉專抽獎",
+   "source": "2019-04 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "e971",
+   "title": "梗圖著色",
+   "source": "2019-04 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "e972",
+   "title": "貨幣轉換",
+   "source": "2019-05 TOI",
+   "style": "likely_math",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "e973",
+   "title": "滿意度調查",
+   "source": "2019-04 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "e974",
+   "title": "座位安排",
+   "source": "201905 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "e975",
+   "title": "情書解密",
+   "source": "2019-05 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "f043",
+   "title": "小豪的回家作業",
+   "source": "2020-04 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "f044",
+   "title": "史萊姆生態區",
+   "source": "2020-04 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "f045",
+   "title": "身分驗證機制",
+   "source": "2020-04 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "f070",
+   "title": "韓信點兵",
+   "source": "2020-05 TOI",
+   "style": "likely_math",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "f071",
+   "title": "刮刮樂",
+   "source": "2020-05 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "f072",
+   "title": "家裡的後花園",
+   "source": "2020-05 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "f147",
+   "title": "點餐系統",
+   "source": "2020-06 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "f148",
+   "title": "定向越野",
+   "source": "2020-06 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "f149",
+   "title": "炸彈偵測器",
+   "source": "2020-06 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "f373",
+   "title": "週年慶",
+   "source": "202010 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "f374",
+   "title": "分組",
+   "source": "202010 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "f375",
+   "title": "神奇肥料",
+   "source": "202010 TOI",
+   "style": "likely_math",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "f441",
+   "title": "評分系統",
+   "source": "202011 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "f442",
+   "title": "老鷹抓小雞",
+   "source": "202011 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "f443",
+   "title": "商品擺設",
+   "source": "202011 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "f513",
+   "title": "舉旗遊戲",
+   "source": "202012 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "f514",
+   "title": "拼字遊戲",
+   "source": "202012 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "f515",
+   "title": "英文縮寫",
+   "source": "202012 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "f706",
+   "title": "時區",
+   "source": "202103 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "f707",
+   "title": "幸運 7",
+   "source": "202103 TOI",
+   "style": "likely_math",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "f708",
+   "title": "蟲蟲危機",
+   "source": "202103 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "f818",
+   "title": "物競天擇",
+   "source": "202104 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "f819",
+   "title": "圖書館",
+   "source": "202104 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "f820",
+   "title": "極限運動",
+   "source": "202104 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "g004",
+   "title": "社區熱門度",
+   "source": "202105 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "g005",
+   "title": "倒置文章",
+   "source": "202105 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "g006",
+   "title": "密碼備忘錄",
+   "source": "202105 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "g496",
+   "title": "彗星列車",
+   "source": "202110 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "g497",
+   "title": "電梯",
+   "source": "202110 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "g498",
+   "title": "兔子跳躍",
+   "source": "202110 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "g541",
+   "title": "類題:兔子跳躍(TOIP)",
+   "source": "202110 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": true
+  },
+  {
+   "id": "g796",
+   "title": "檔案分類",
+   "source": "202111 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "g797",
+   "title": "洗牌",
+   "source": "202111 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "g798",
+   "title": "帶動商機",
+   "source": "202111 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "h033",
+   "title": "雜訊移除",
+   "source": "202112 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "h034",
+   "title": "宴會",
+   "source": "202112 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "h035",
+   "title": "夜市",
+   "source": "202112 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "h658",
+   "title": "捕魚",
+   "source": "202203 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "h659",
+   "title": "計程車",
+   "source": "202203 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "h660",
+   "title": "躲避球",
+   "source": "202203 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "i069",
+   "title": "岩石觀察",
+   "source": "202204 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "i070",
+   "title": "比對卡片",
+   "source": "202204 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "i071",
+   "title": "風景",
+   "source": "202204 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "i164",
+   "title": "比對卡片(進階版)",
+   "source": "202204 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": true
+  },
+  {
+   "id": "i376",
+   "title": "尋寶",
+   "source": "202205 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "i377",
+   "title": "單字找找看",
+   "source": "202205 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "i378",
+   "title": "垂直對稱",
+   "source": "202205 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "j178",
+   "title": "手遊廣告",
+   "source": "202210 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "j179",
+   "title": "資料分類",
+   "source": "202210 TOI",
+   "style": "likely_math",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "j180",
+   "title": "戰備存糧",
+   "source": "202210 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "j352",
+   "title": "開心農場",
+   "source": "202211 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "j353",
+   "title": "瀏覽網站",
+   "source": "202211 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "j354",
+   "title": "積木對接",
+   "source": "202211 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "j536",
+   "title": "不穩定的礦石",
+   "source": "202212 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "j537",
+   "title": "工廠派遣",
+   "source": "202212 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "j538",
+   "title": "賣場設置",
+   "source": "202212 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "k253",
+   "title": "庫存清理",
+   "source": "202303 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "k254",
+   "title": "拍七",
+   "source": "202303 TOI",
+   "style": "likely_math",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "k255",
+   "title": "鑿井取水",
+   "source": "202303 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "k397",
+   "title": "會議安排",
+   "source": "202305 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "k398",
+   "title": "密室逃脫",
+   "source": "202305 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "k399",
+   "title": "取貨",
+   "source": "202305 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "k466",
+   "title": "成績分析",
+   "source": "202304 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "k467",
+   "title": "分班",
+   "source": "202304 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "k468",
+   "title": "打靶",
+   "source": "202304 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "m396",
+   "title": "煲仔飯",
+   "source": "202310 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "m397",
+   "title": "烤肉",
+   "source": "202310 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "m398",
+   "title": "超市排隊",
+   "source": "202310 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "m581",
+   "title": "狼人殺",
+   "source": "202311 TOI",
+   "style": "nonmath",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "m582",
+   "title": "書房",
+   "source": "202311 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "m583",
+   "title": "精靈王國",
+   "source": "202311 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "m800",
+   "title": "辦公室",
+   "source": "202312 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "m801",
+   "title": "鏡像對稱",
+   "source": "202312 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "m802",
+   "title": "填字遊戲",
+   "source": "202312 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "n360",
+   "title": "搶21",
+   "source": "202403 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "n361",
+   "title": "數字旅館",
+   "source": "202403 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "n362",
+   "title": "質數遊戲",
+   "source": "202403 TOI",
+   "style": "likely_math",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "n630",
+   "title": "電影院",
+   "source": "202404 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "n631",
+   "title": "撲克",
+   "source": "202404 TOI",
+   "style": "likely_math",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "n632",
+   "title": "熱門商品",
+   "source": "202404 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "n910",
+   "title": "數織",
+   "source": "202406 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "n912",
+   "title": "吸血鬼",
+   "source": "202406 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "o578",
+   "title": "起司",
+   "source": "202409 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "o579",
+   "title": "電動滑板車",
+   "source": "202409 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "o580",
+   "title": "因數計算",
+   "source": "202409 TOI",
+   "style": "likely_math",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "o921",
+   "title": "生日快樂",
+   "source": "202411 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "o922",
+   "title": "年貨大街",
+   "source": "202411 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "o923",
+   "title": "陣列運算",
+   "source": "202411 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "p900",
+   "title": "旅遊計畫",
+   "source": "202412 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "p901",
+   "title": "香料",
+   "source": "202412 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "p902",
+   "title": "凱撒密碼",
+   "source": "202412 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "p903",
+   "title": "萬有引力",
+   "source": "202503 TOI",
+   "style": "likely_math",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "p904",
+   "title": "捷運",
+   "source": "202503 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "p905",
+   "title": "找數字",
+   "source": "202503 TOI",
+   "style": "likely_math",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "p906",
+   "title": "食譜換算",
+   "source": "202504 TOI",
+   "style": "likely_math",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "p907",
+   "title": "學測",
+   "source": "202504 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "p908",
+   "title": "地底寶藏",
+   "source": "202504 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "p909",
+   "title": "窗花",
+   "source": "202506 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "p910",
+   "title": "午餐",
+   "source": "202506 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "p911",
+   "title": "橋牌",
+   "source": "202506 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "p912",
+   "title": "茶飲",
+   "source": "202509 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "p913",
+   "title": "冪",
+   "source": "202509 TOI",
+   "style": "likely_math",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "p914",
+   "title": "完美數",
+   "source": "202509 TOI",
+   "style": "likely_math",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "p915",
+   "title": "紅豆餅",
+   "source": "202511 TOI",
+   "style": "unreviewed",
+   "dup_of": "r858",
+   "variant": false
+  },
+  {
+   "id": "p916",
+   "title": "樂透",
+   "source": "202511 TOI",
+   "style": "unreviewed",
+   "dup_of": "r859",
+   "variant": false
+  },
+  {
+   "id": "p917",
+   "title": "符文",
+   "source": "202511 TOI",
+   "style": "unreviewed",
+   "dup_of": "r860",
+   "variant": false
+  },
+  {
+   "id": "p918",
+   "title": "串燒",
+   "source": "202512 TOI",
+   "style": "unreviewed",
+   "dup_of": "r864",
+   "variant": false
+  },
+  {
+   "id": "p919",
+   "title": "社團",
+   "source": "202512 TOI",
+   "style": "unreviewed",
+   "dup_of": "r865",
+   "variant": false
+  },
+  {
+   "id": "p920",
+   "title": "塗鴉連線",
+   "source": "202512 TOI",
+   "style": "unreviewed",
+   "dup_of": "r866",
+   "variant": false
+  },
+  {
+   "id": "p921",
+   "title": "紅包",
+   "source": "202603 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "p922",
+   "title": "選舉",
+   "source": "202603 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "p923",
+   "title": "湯圓",
+   "source": "202603 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "p924",
+   "title": "水晶共鳴",
+   "source": "202605 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "p925",
+   "title": "鬆餅",
+   "source": "202605 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "p926",
+   "title": "礦業調度",
+   "source": "202605 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "p927",
+   "title": "調香師",
+   "source": "202606 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "p928",
+   "title": "雷射探測",
+   "source": "202606 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "p929",
+   "title": "像素圖",
+   "source": "202606 TOI",
+   "style": "math",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "p932",
+   "title": "大魔導士",
+   "source": "202610 TOI",
+   "style": "unreviewed",
+   "dup_of": null,
+   "variant": false
+  },
+  {
+   "id": "r858",
+   "title": "紅豆餅",
+   "source": "202511 TOI(r版)",
+   "style": "unreviewed",
+   "dup_of": "p915",
+   "variant": false
+  },
+  {
+   "id": "r859",
+   "title": "樂透",
+   "source": "202511 TOI(r版)",
+   "style": "unreviewed",
+   "dup_of": "p916",
+   "variant": false
+  },
+  {
+   "id": "r860",
+   "title": "符文",
+   "source": "202511 TOI(r版)",
+   "style": "unreviewed",
+   "dup_of": "p917",
+   "variant": false
+  },
+  {
+   "id": "r864",
+   "title": "串燒",
+   "source": "202512 TOI(r版)",
+   "style": "unreviewed",
+   "dup_of": "p918",
+   "variant": false
+  },
+  {
+   "id": "r865",
+   "title": "社團",
+   "source": "202512 TOI(r版)",
+   "style": "unreviewed",
+   "dup_of": "p919",
+   "variant": false
+  },
+  {
+   "id": "r866",
+   "title": "塗鴉連線",
+   "source": "202512 TOI(r版)",
+   "style": "unreviewed",
+   "dup_of": "p920",
+   "variant": false
+  }
+ ]
+}

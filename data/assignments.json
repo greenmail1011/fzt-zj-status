@@ -1,0 +1,74 @@
+{
+ "assignments": [
+  {
+   "id": "2026-12-05-N-1",
+   "class": "N",
+   "title": "12/05(六)課後練習(初中級)",
+   "problems": [
+    {
+     "id": "b184",
+     "title": "運動比賽(第一階段)",
+     "judge": "fzt-judge"
+    }
+   ],
+   "status": "posted",
+   "posted_on": "2026-12-05",
+   "note": "Harry 自行出題"
+  },
+  {
+   "id": "2026-12-05-N-2",
+   "class": "N",
+   "title": "12/05(六)課後練習(初中級)",
+   "problems": [
+    {
+     "id": "m581",
+     "title": "狼人殺 (Werewolves)",
+     "judge": "zerojudge"
+    }
+   ],
+   "status": "posted",
+   "posted_on": "2026-12-07",
+   "note": "補發，標題沿用上週六；與 b184 那份同名，排序在前，Harry 可自行調整"
+  },
+  {
+   "id": "2026-12-06-JK-1",
+   "class": "JK",
+   "title": "12/06(日)課後練習(初、中級)",
+   "problems": [
+    {
+     "id": "m581",
+     "title": "狼人殺 (Werewolves)",
+     "judge": "zerojudge"
+    }
+   ],
+   "status": "posted",
+   "posted_on": "2026-12-07",
+   "note": "與 N班 同一題；t101 運動比賽(完整版)尚未加入，待 Harry 決定"
+  },
+  {
+   "id": "2026-10-03-N-1",
+   "class": "N",
+   "title": "10/03(六)課後練習(初、中級)",
+   "problems": [
+    {
+     "id": "f071",
+     "title": "刮刮樂",
+     "judge": "zerojudge"
+    },
+    {
+     "id": "q366",
+     "title": "十字轟炸",
+     "judge": "zerojudge"
+    },
+    {
+     "id": "b548",
+     "title": "賓果遊戲",
+     "judge": "zerojudge"
+    }
+   ],
+   "status": "posted",
+   "posted_on": "2026-10-16",
+   "note": "歷史紀錄（來自 Classroom）"
+  }
+ ]
+}
