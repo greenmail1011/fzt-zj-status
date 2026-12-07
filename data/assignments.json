@@ -69,6 +69,38 @@
    "status": "posted",
    "posted_on": "2026-10-16",
    "note": "歷史紀錄（來自 Classroom）"
+  },
+  {
+   "id": "2026-12-07-AA-5",
+   "class": "AA",
+   "title": "12/06(日)課後練習(初級)",
+   "problems": [
+    {
+     "id": "DAILY",
+     "title": "未來斑馬線上解題系統",
+     "judge": "fzt-judge",
+     "url": "https://fzt-judge.com/Problems?tabid=DAILY#tab07"
+    }
+   ],
+   "status": "posted",
+   "posted_on": "2026-12-07",
+   "note": "Harry 手動發布（12/07 13:50）；固定內容班"
+  },
+  {
+   "id": "2026-12-07-AD-6",
+   "class": "AD",
+   "title": "12/05(六)課後練習",
+   "problems": [
+    {
+     "id": "DAILY",
+     "title": "未來斑馬線上解題系統",
+     "judge": "fzt-judge",
+     "url": "https://fzt-judge.com/Problems?tabid=DAILY#tab07"
+    }
+   ],
+   "status": "posted",
+   "posted_on": "2026-12-07",
+   "note": "Harry 手動發布（12/07 13:52）；固定內容班"
   }
  ]
 }

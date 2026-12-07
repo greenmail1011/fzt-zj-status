@@ -76,7 +76,7 @@ const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;
 const get = n => fetch('data/' + n + '?t=' + Date.now()).then(r => { if(!r.ok) throw new Error(n + ' ' + r.status); return r.json(); });
 const fmt = s => { if(!s) return '—'; const d = new Date(s); return isNaN(d) ? esc(s) :
   d.toLocaleString('zh-TW',{timeZone:'Asia/Taipei',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:false}); };
-const pUrl = p => (p.judge === 'fzt-judge' ? 'https://fzt-judge.com' : 'https://zerojudge.tw') + '/ShowProblem?problemid=' + p.id;
+const pUrl = p => p.url || (p.judge === 'fzt-judge' ? 'https://fzt-judge.com' : 'https://zerojudge.tw') + '/ShowProblem?problemid=' + p.id;
 
 Promise.all([get('classes.json'), get('assignments.json'), get('progress.json'), get('status.json'), get('toi_problems.json')])
 .then(([cl, as, pg, st, tp]) => {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:50:00+08:00",
+ "updated": "2026-12-07T14:54+08:00",
  "last_run": null,
  "runs": [],
  "classes": {
@@ -10,6 +10,14 @@
   "JK": {
    "state": "posted",
    "detail": "12/06 作業已發布（m581）；t101 待決定"
+  },
+  "AA": {
+   "state": "posted",
+   "detail": "12/06(日)課後練習(初級)：DAILY"
+  },
+  "AD": {
+   "state": "posted",
+   "detail": "12/05(六)課後練習：DAILY"
   }
  }
 }
